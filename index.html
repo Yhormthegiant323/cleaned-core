@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<title>Fallout Builder v14</title>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<h2>Fallout Builder v14</h2>
+
+<div>
+Race:
+<select id="race">
+<option value="human">Human</option>
+<option value="ghoul">Ghoul</option>
+<option value="robot">Robot</option>
+<option value="mutant">Mutant</option>
+</select>
+
+Subset:
+<select id="subset">
+<option value="default">Default</option>
+<option value="protectron">Protectron</option>
+<option value="mr_handy">Mr Handy</option>
+</select>
+</div>
+
+<hr/>
+
+<div class="panel">
+HP: <span id="hp"></span> |
+AP: <span id="ap"></span> |
+DR: <span id="dr"></span> |
+Carry: <span id="carry"></span>
+</div>
+
+<div id="specialRow" class="special"></div>
+
+<h3>Skills</h3>
+<div id="skillTotals" class="skills"></div>
+
+<script type="module" src="app/app.js"></script>
+</body>
+</html>

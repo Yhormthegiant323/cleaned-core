@@ -1,0 +1,39 @@
+
+body{
+  background:#050b08;
+  color:#7CFFB2;
+  font-family:monospace;
+}
+
+.panel{
+  border:1px solid #2cff9a;
+  padding:6px;
+  margin:6px 0;
+}
+
+.special{
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  gap:8px;
+  margin-top:10px;
+}
+
+.spec{
+  border:1px solid #2cff9a;
+  text-align:center;
+  padding:4px;
+}
+
+.num{
+  font-size:18px;
+  font-weight:bold;
+}
+
+.skills{
+  max-width:300px;
+}
+
+.skill{
+  display:flex;
+  justify-content:space-between;
+}
